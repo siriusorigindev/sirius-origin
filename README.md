@@ -1,33 +1,28 @@
 # Sirius Origin
 
-A lightweight browser built for fast browsing and fast downloads, with privacy and simplicity at its core.
-
-## Download
-
-Get the latest version from the [Releases](https://github.com/siriusorigindev/sirius-origin/releases) page.
+A lightweight, privacy-first web browser for Windows. Your browser should feel like home. No tracking. No telemetry. No clutter.
 
 ## Features
 
 - **Fast browsing** with Memory Saver and CPU Saver
-- **Fast downloads** with a built-in download manager
+- **Smart Download Manager**: legit files finish fast, shady ones don't finish at all
 - **Shield** for ads, trackers, popups, and fingerprint protection
-- **Multiple profiles**, each with its own data
-- **Password manager and autofill**, stored locally on your device
-- **186 application languages**
-- **No telemetry.** Sirius Origin does not track you.
+- **Multiple profiles** with separate data for each profile
+
+## Download
+
+Get the latest release from the [Releases](https://github.com/siriusorigindev/sirius-origin/releases) page.
+
+## Installation
+
+1. Download the installer from Releases.
+2. Run the installer and follow the steps.
+3. Launch Sirius Origin from the Start menu or desktop shortcut.
 
 ## Support
 
-Sirius Origin is developed by an individual developer. If you like it, you can support development here:
-
-https://ko-fi.com/siriusorigin
-
-## Bug reports
-
-Found a bug? Please report it on the [Issues](https://github.com/siriusorigindev/sirius-origin/issues) page.
+Sirius Origin is free to use. If you enjoy it, you can support development on [Ko-fi](https://ko-fi.com/siriusorigin).
 
 ## License
 
-Copyright (c) Sirius Origin. All rights reserved.
-
-Sirius Origin is proprietary software. Redistribution and modification are not permitted without permission.
+Sirius Origin is proprietary software. All rights reserved.
