@@ -1,0 +1,4 @@
+# Sirius Origin translate URL pattern. First non-comment line is used.
+# Tokens: {host} {path} {query} {sl} {tl} {url}
+# Only edit this if Google changes the translate URL format.
+https://{host}.translate.goog{path}?_x_tr_sl={sl}&_x_tr_tl={tl}&_x_tr_hl={tl}&_x_tr_pto=wapp{query}
